@@ -1,2 +1,2 @@
-# solvaise-ml-project-
-Solvaise Women in Data-Classification  &amp; Regression-Completed notebook
+ solvaise-ml-project-
+Solvaise Women in Data-Classification & Regression-Completed notebook
